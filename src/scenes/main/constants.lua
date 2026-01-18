@@ -1,0 +1,8 @@
+return {
+    ISBALL = 1,
+    ISPLAYER1 = 2,
+    ISPLAYER2 = 3,
+    HASDRAWABLE = 4,
+    HASVELOCITY = 5,
+    PLAYERSPEED = 500
+}
